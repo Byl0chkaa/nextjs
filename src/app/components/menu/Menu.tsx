@@ -8,13 +8,13 @@ export const Menu = () => {
                 <Link href='/'>home</Link>
             </li>
             <li>
-                <Link href='/about'>about</Link>
+                <Link href='/users'>about</Link>
             </li>
             <li>
-                <Link href='/contacts'>contacts</Link>
+                <Link href='/posts'>contacts</Link>
             </li>
             <li>
-                <Link href='/users'>users</Link>
+                <Link href='/comments'>users</Link>
             </li>
         </ul>
             <hr/>
