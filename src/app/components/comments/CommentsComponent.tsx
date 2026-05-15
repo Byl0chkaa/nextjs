@@ -1,4 +1,5 @@
 import {getAllComments} from "@/src/services/api.service";
+import Link from "next/link";
 
 export const CommentsComponent = async() => {
     const comments = await getAllComments();
@@ -6,7 +7,9 @@ export const CommentsComponent = async() => {
     return (
         <>
             {
-                comments.map((comment) => (<div key={comment.id}><p>{comment.id} ----- {comment.name}</p></div>))
+                comments.map((comment) => (<div key={comment.id}>
+                    <Link href={'/comments/' +comment.id.toString()}><p>{comment.id}. {comment.name}</p></Link>
+                </div>))
             }
         </>
     );

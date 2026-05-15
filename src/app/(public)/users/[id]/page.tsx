@@ -1,12 +1,13 @@
 import React from 'react';
-import {UsersComponent} from "@/src/app/components/users/UsersComponent";
 
-const UsersPage = () => {
+
+const UserPage = async () => {
+
     return (
         <div>
-            <UsersComponent/>
+
         </div>
     );
 };
 
-export default UsersPage;
+export default UserPage;

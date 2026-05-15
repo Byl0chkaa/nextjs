@@ -1,10 +1,10 @@
 import {Metadata} from "next";
 
-export const metadata: Metadata = {title: 'CommentsLayout metadata'}
+export const metadata: Metadata = {title: 'CommentLayout metadata'}
 
 type Props = { children: React.ReactNode }
 
-const CommentsLayout = ({children}: Props) => {
+const CommentLayout = ({children}: Props) => {
     return (
         <>
             {children}
@@ -12,4 +12,4 @@ const CommentsLayout = ({children}: Props) => {
     )
 }
 
-export default CommentsLayout;
+export default CommentLayout;

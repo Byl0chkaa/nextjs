@@ -1,12 +1,12 @@
 import React from 'react';
-import {CommentsComponent} from "@/src/app/components/comments/CommentsComponent";
 
-const CommentsPage = () => {
+
+const CommentPage = () => {
     return (
         <div>
-            <CommentsComponent/>
+
         </div>
     );
 };
 
-export default CommentsPage;
+export default CommentPage;
