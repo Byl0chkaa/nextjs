@@ -1,12 +1,5 @@
-import {getUserById} from "@/src/services/api.service";
-import IUser from "@/src/models/IUser";
+export const UserCommponent = async () => {
 
-type UserProps = {
-    user:IUser
-}
-
-export const UserCommponent = async ({user}) => {
-    const user = await getUserById();
     return (
         <div>
 
