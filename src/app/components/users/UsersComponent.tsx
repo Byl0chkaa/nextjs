@@ -7,7 +7,7 @@ const users = await getAllUsers();
     return (
         <div>
             {users.map((user) => (<div key={user.id}>
-                    <Link href={'/users/'+ user.id.toString()}><p>{user.id}. {user.name}</p></Link>
+                    <Link href={'/users/'+ user.id.toString()}>{user.id}. {user.name}</Link>
                 </div>
             ))}
         </div>
