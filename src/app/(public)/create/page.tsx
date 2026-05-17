@@ -1,10 +1,10 @@
 import React from 'react';
-import {actionAdd} from "@/src/serverActions/ServerAction";
+import {CreateAction} from "@/src/serverAction/CreateAction";
 
 const CreatePage = () => {
     return (
         <div>
-            <form action={actionAdd}></form>
+            <form action={CreateAction}></form>
         </div>
     );
 };

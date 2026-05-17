@@ -10,6 +10,7 @@ export const CarsComponent = async () => {
                 cars.map(car => <div key={car.id}>
                     <p>Brand: {car.brand}</p>
                     <p>Price: {car.price}</p>
+                    <p>Year: {car.year}</p>
                 </div>)
             }
         </div>
