@@ -12,6 +12,7 @@ const data ={
 
 const validatedCars = CarSchema.safeParse(data);
 
+
 const response = await fetch("http://owu.linkpc.net/carsAPI/v1/cars", {
     method: "POST",
     body: JSON.stringify(validatedCars.data),
@@ -21,6 +22,6 @@ const response = await fetch("http://owu.linkpc.net/carsAPI/v1/cars", {
 });
 
 if (!response.ok) {
-    console.log('error');
+    console.log('not valid car');
 }
 }
