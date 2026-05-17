@@ -1,7 +1,7 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type {Metadata} from "next";
+import {Geist, Geist_Mono} from "next/font/google";
 import "./globals.css";
-import {Menu} from "@/src/app/components/menu/Menu";
+import {Menu} from "@/src/components/menu/Menu";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,7 +31,6 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
       <Menu/>
       {children}
-      <hr/>
       </body>
     </html>
   );
