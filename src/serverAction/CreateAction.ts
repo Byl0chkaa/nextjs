@@ -1,25 +1,20 @@
 "use server";
 
-import {CarSchema} from "@/lib/schema";
 import {createCar} from "@/src/services/api.service";
+import {CarFormData, joiSchema} from "@/lib/joiSchema";
 
-export async function CreateAction(formData: FormData): Promise<void> {
+export async function CreateAction(formData: CarFormData): Promise<void> {
 
-    const data = {
-        brand: formData.get('brand'),
-        price: Number(formData.get('price')),
-        year: Number(formData.get('year'))
-    };
+    const { error, value } = joiSchema.validate(formData);
 
-    const validatedCars = CarSchema.safeParse(data);
-
-    if (!validatedCars.success) {
-        console.log('Validation errors:', validatedCars.error.flatten());
+    if (error) {
+        console.log('Validation errors on server:', error.details);
         return;
     }
 
+    const response = await createCar(value);
 
-    const response = await createCar(validatedCars.data);
+
 
     if (!response.ok) {
         console.log('not valid car');
